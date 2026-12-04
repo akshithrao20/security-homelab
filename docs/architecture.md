@@ -26,8 +26,8 @@ Status: **planned** (build week of Dec 14). This page is updated as each part go
 
 | Control | Status |
 |---|---|
-| Secret scanning + push protection on all repos | ⏳ |
-| Dependabot alerts on all repos | ⏳ |
+| Secret scanning + push protection on all repos | ✅ Dec 4 |
+| Dependabot alerts on all repos | ✅ Dec 4 |
 | 2FA on GitHub, cloud console, email | ⏳ |
 | Tailscale tailnet, zero public ports | ⏳ |
 | Nginx TLS proxy in front of the SIEM | ⏳ |
